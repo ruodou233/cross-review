@@ -87,7 +87,7 @@ description: 在重要方案定稿前或重要修改落地后，调用独立审�
 
 - Codex → Claude 审查位：`/Users/luanma/Documents/AgentOps/bin/claude-review`
 - 默认模型：`claude-opus-5-5`
-- 默认 effort：`high`
+- 默认 effort：`low`；复杂审查按任务需要提高到 `high`
 - 调用方式：本机 Claude Desktop 网关 `http://127.0.0.1:15722/v1/messages`，由当前中转配置转发
 - 审查请求：无工具、独立文本请求；结果回验返回模型、`stop_reason` 和 usage
 - 旧的 `claude-opus-5` CLI 路径仅在显式指定时使用，不是默认路径
